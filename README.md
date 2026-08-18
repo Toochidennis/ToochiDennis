@@ -1,15 +1,20 @@
 ### 👋 Hi, I'm Toochi Dennis
 
-Software Engineer specializing in **backend systems, desktop applications, and learning platforms**.
+Software Engineer and Co-founder of **LinkSkool Online Ventures Limited**, focused on building **scalable backend systems, desktop applications, offline-first platforms, and education technology products**.
 
-I work primarily with **TypeScript, NestJS, React, Electron, Flutter, Python, kotlin, Java, and PHP**, building scalable applications backed by **PostgreSQL, SQLite, MySQL, and Supabase**.
+I work across **TypeScript, NestJS, Node.js, React, Electron, Flutter, Kotlin, Java, Python, and PHP**, with production experience using **PostgreSQL, MySQL, SQLite, Redis, Supabase, Docker, REST APIs, GraphQL, and background job systems**.
 
-My interests include **offline-first systems, cybersecurity, developer tooling, and educational technology**.
+My engineering interests include **backend architecture, distributed systems, offline synchronization, authentication and authorization, schema-driven UI, API design, system performance, cybersecurity, and developer tooling**.
 
-I also teach **programming, cybersecurity, and robotics**, helping students move from theory to real-world development.
+I build systems that operate across **web, mobile, desktop, and low-connectivity environments**, with a strong focus on **security, scalability, maintainability, and long-term system stability**.
 
-📫 WhatsApp: +2349030270148
-📫 Facebook: Toochi Dennis
+Beyond software development, I teach **programming, cybersecurity, robotics, and emerging technologies**, helping learners move from theory into practical engineering.
+
+Currently building and contributing to products across **EdTech, school management, learning platforms, AI-powered education, and backend infrastructure**.
+
+📫 **WhatsApp:** +234 903 027 0148
+📫 **Facebook:** Toochi Dennis
+📫 **Facebook:** Toochuwkwu Dennis
 
 
 <!---
