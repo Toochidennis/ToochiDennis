@@ -14,7 +14,7 @@ Currently building and contributing to products across **EdTech, school manageme
 
 📫 **WhatsApp:** +234 903 027 0148
 📫 **Facebook:** Toochi Dennis
-📫 **Facebook:** Toochuwkwu Dennis
+📫 **LinkedIn:** Toochuwkwu Dennis
 
 
 <!---
