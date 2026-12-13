@@ -45,6 +45,6 @@ Outside product work I teach programming, cybersecurity and robotics.
 
 ### Contact
 
-- **LinkedIn:** Toochukwu Dennis
+- **LinkedIn:** [Toochukwu Dennis](https://www.linkedin.com/in/toochukwu-dennis)
 - **X:** [@ToochukwuDennis](https://x.com/ToochukwuDennis)
 - **Facebook:** Toochi Dennis
